@@ -1,0 +1,6 @@
+{
+  "name": "BumiLestari — Kampanye Minim Sampah & Teknologi Hijau",
+  "description": "Platform kampanye lingkungan, edukasi gaya hidup minim sampah, simulasi kalkulator hemat listrik, dan katalog produk ramah lingkungan serta teknologi hijau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
